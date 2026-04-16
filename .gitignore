@@ -1,0 +1,32 @@
+# Environment variables (never commit real secrets)
+.env
+.env.local
+.env.*.local
+
+# .NET build output
+**/bin/
+**/obj/
+*.user
+*.userosscache
+*.suo
+
+# .NET tooling
+.vs/
+
+# Node / Vite
+node_modules/
+dist/
+.vite/
+*.log
+
+# Test / coverage
+**/TestResults/
+coverage/
+*.trx
+
+# OS
+Thumbs.db
+.DS_Store
+
+# IDE
+.idea/
